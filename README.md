@@ -154,9 +154,9 @@ LICENSE                   GPL-3.0 (original)
 
 ## Licencia
 
-GPL-3.0, heredada de [Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch) y
-[borealis](https://github.com/XITRIX/borealis). Ver [LICENSE](LICENSE). Los cambios de este fork se publican bajo la
-misma licencia.
+GPL-3.0, heredada de [Moonlight-Switch](https://github.com/XITRIX/Moonlight-Switch). Ver [LICENSE](LICENSE). Los
+cambios de este fork se publican bajo la misma licencia. El submódulo [borealis](https://github.com/pau-olive/borealis)
+conserva su licencia original, Apache 2.0, con sus avisos de copyright y los ficheros modificados marcados.
 
 ## Autor
 
