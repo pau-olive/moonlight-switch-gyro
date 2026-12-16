@@ -148,6 +148,10 @@ LICENSE                   GPL-3.0 (original)
 ## Estado y siguientes pasos
 
 - Funcional y probado en una Switch real con dos Joy-Con sueltos contra Sunshine en Windows.
+- Compilación comprobada desde cero en GitHub Actions: el workflow `Switch` lanzado a mano sobre la rama
+  `gyro-por-jugador` (con el submódulo borealis de este fork) termina en verde para Switch 1 y Switch 2
+  ([ejecución del 16/12/2026](https://github.com/pau-olive/moonlight-switch-gyro/actions/runs/49882925342)). Los
+  workflows heredados solo saltan solos en `master`; para repetirlo: `gh workflow run switch.yml --ref gyro-por-jugador`.
 - Solo cubre la Switch 1 (backend `platforms/switch` de borealis). El backend de Switch 2 no se ha tocado.
 - Siguiente paso natural: proponer el cambio al original (pull request a XITRIX/borealis) y sincronizar el fork con
   `master` cuando haya versiones nuevas.
